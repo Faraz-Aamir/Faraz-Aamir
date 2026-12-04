@@ -1,103 +1,230 @@
 <div align="center">
 
-# Faraz Aamir
+# NEURAL LINK ESTABLISHED
 
-███████╗ █████╗ ██████╗  █████╗ ███████╗    █████╗  █████╗ ███╗   ███╗██╗██████╗ 
-██╔════╝██╔══██╗██╔══██╗██╔══██╗╚══███╔╝   ██╔══██╗██╔══██╗████╗ ████║██║██╔══██╗
-█████╗  ███████║██████╔╝███████║  ███╔╝    ███████║███████║██╔████╔██║██║██████╔╝
-██╔══╝  ██╔══██║██╔══██╗██╔══██║ ███╔╝     ██╔══██║██╔══██║██║╚██╔╝██║██║██╔══██╗
-██║     ██║  ██║██║  ██║██║  ██║███████╗   ██║  ██║██║  ██║██║ ╚═╝ ██║██║██║  ██║
-╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═╝
+```
+  █████▒▄▄▄       ██▀███   ▄▄▄      ▒███████▒    ▄▄▄      ▄▄▄       ███▄ ▄███▓ ██▓ ██▀███
+▓██   ▒▒████▄    ▓██ ▒ ██▒▒████▄    ▒ ▒ ▒ ▄▀░   ▒████▄   ▒████▄    ▓██▒▀█▀ ██▒▓██▒▓██ ▒ ██▒
+▒████ ░▒██  ▀█▄  ▓██ ░▄█ ▒▒██  ▀█▄  ░ ▒ ▄▀▒░    ▒██  ▀█▄ ▒██  ▀█▄  ▓██    ▓██░▒██▒▓██ ░▄█ ▒
+░▓█▒  ░░██▄▄▄▄██ ▒██▀▀█▄  ░██▄▄▄▄██   ▄▀▒   ░   ░██▄▄▄▄██░██▄▄▄▄██ ▒██    ▒██ ░██░▒██▀▀█▄
+░▒█░    ▓█   ▓██▒░██▓ ▒██▒ ▓█   ▓██▒▒███████▒    ▓█   ▓██▒▓█   ▓██▒▒██▒   ░██▒░██░░██▓ ▒██▒
+ ▒ ░    ▒▒   ▓▒█░░ ▒▓ ░▒▓░ ▒▒   ▓▒█░░▒▒ ▓░▒░▒    ▒▒   ▓▒█░▒▒   ▓▒█░░ ▒░   ░  ░░▓  ░ ▒▓ ░▒▓░
+ ░       ▒   ▒▒ ░  ░▒ ░ ▒░  ▒   ▒▒ ░░░▒ ▒ ░ ▒     ▒   ▒▒ ░ ▒   ▒▒ ░░  ░      ░ ▒ ░  ░▒ ░ ▒░
+ ░ ░     ░   ▒     ░░   ░   ░   ▒   ░ ░ ░ ░ ░     ░   ▒    ░   ▒   ░      ░    ▒ ░  ░░   ░
+             ░  ░   ░           ░  ░  ░ ░             ░  ░     ░  ░       ░    ░     ░
+                                    ░
+```
 
-**Cybersecurity Student · Full-Stack Developer**
-
-BS Cybersecurity @ FAST NUCES Islamabad · Class of 2029
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-faraz--aamir-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faraz-aamir)
-[![Portfolio](https://img.shields.io/badge/Portfolio-farazaamir.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://farazaamir.vercel.app/)
-
-</div>
-
----
-
-## 👋 About Me
-
-I'm a cybersecurity student based in Islamabad, Pakistan, learning how systems are built and how they are broken, so I can help secure them. I also build modern web apps, and I like working at the point where development and security meet.
-
-```bash
-$ whoami
-faraz-aamir
-
-$ cat /etc/location
-Islamabad, Pakistan
-
-$ cat ~/focus
-cybersecurity · networking · ethical hacking · full-stack development
-
-$ systemctl status opportunities
-● active (open to internships, collaborations and learning opportunities)
+```
+SYSTEM BREACH DETECTED
+ACCESSING MAINFRAME... ████████████ 100%
+LOADING PROFILE...
+CONNECTION: SECURE
 ```
 
 ---
 
-## 🛠️ Tech Stack
+</div>
+
+## TERMINAL SESSION - USER: Faraz Aamir
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,python,bash,linux,git,github,figma,vscode&theme=dark)](https://skillicons.dev)
+<table>
+<tr>
+<td width="50%">
+
+```bash
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ whoami
+faraz-aamir
+
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ cat /etc/location
+Islamabad, Pakistan
+
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ systemctl status
+Open to New Opportunities
+```
+
+</td>
+<td width="50%">
+
+```bash
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ cat ~/.profile
+HACKER_LEVEL=ELITE
+FIREWALL_STATUS=BYPASSED
+NEURAL_LINK=ACTIVE
+
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ echo $MISSION
+Cybersecurity student at FAST NUCES
+Islamabad | Class of 2029
+Learning cybersecurity, networking,
+and ethical hacking.
+```
+
+</td>
+</tr>
+</table>
+
+```
+═══════════════════════════════════════════════════════════════
+NEURAL INTERFACE SYNCHRONIZED | ACCESSING DIGITAL UNDERGROUND
+═══════════════════════════════════════════════════════════════
+```
 
 </div>
 
-| Area | What I'm working with |
-|------|----------------------|
-| **Security** | Ethical hacking fundamentals, networking, Linux |
-| **Web Development** | TypeScript, React, Next.js, Node.js, Tailwind CSS |
-| **Tools** | Git, GitHub, VS Code, Figma |
+---
+
+<div align="center">
+
+## CYBER ARSENAL - WEAPONS CACHE
+
+*Loading digital warfare toolkit...*
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+
+### CORE SYSTEMS
+
+[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,figma,git,github,vscode,discord&theme=dark&perline=4)](https://skillicons.dev)
+
+```
+STATUS: LOADED
+THREAT: MAXIMUM
+```
+
+</td>
+<td align="center" width="25%">
+
+### FRAMEWORKS
+
+![Role](https://img.shields.io/badge/ROLE-Cybersecurity%20%26%20Full%20Stack-00ffff?style=for-the-badge)
+
+```
+STATUS: ACTIVE
+DEFENSE: ONLINE
+```
+
+</td>
+<td align="center" width="25%">
+
+### EXPLOITS
+
+![Networking](https://img.shields.io/badge/EXPLOIT-Networking-00ff00?style=for-the-badge)
+
+```
+STATUS: LEARNING
+PROGRESS: 67%
+```
+
+</td>
+<td align="center" width="25%">
+
+### ENCRYPTION
+
+![Security](https://img.shields.io/badge/SECURITY-MAXIMUM-ff4444?style=for-the-badge)
+
+```
+STATUS: ENCRYPTED
+LEVEL: QUANTUM
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎯 Currently Learning
+<div align="center">
 
-- Network fundamentals and protocol analysis
-- Ethical hacking methodology and CTF practice
-- Secure coding practices for web applications
-- Linux system administration
+## ACTIVE OPERATIONS - CLASSIFIED FILES
 
----
-
-## 🚀 Featured Projects
+```
+DECRYPTING PROJECT DATABASE...
+ACCESSING SECURE REPOSITORIES...
+LOADING OPERATION DETAILS...
+```
 
 <!--
-Add your projects here. Template:
+Project template (uncomment and fill in):
 
-### [Project Name](https://github.com/Faraz-Aamir/repo-name)
-Short one-line description of what it does and why it matters.
-`TypeScript` `Next.js` `Tailwind`
+### OPERATION PHOENIX
+#### [Project Name](https://github.com/Faraz-Aamir/repo-name)
+Short description of the project.
 -->
 
-*Projects coming soon. Check my [repositories](https://github.com/Faraz-Aamir?tab=repositories) in the meantime.*
+*Classified. Declassification in progress...*
 
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Faraz-Aamir&theme=synthwave&background=0d1117&border=00ffff&stroke=ff0080&ring=00ffff&fire=ff0080&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ffff&sideLabels=00ffff&dates=ffffff&hide_border=true&border_radius=15)
+[Browse repositories](https://github.com/Faraz-Aamir?tab=repositories)
 
 </div>
 
 ---
 
-## 📫 Let's Connect
+<div align="center">
 
-I'm always happy to talk about cybersecurity, web development or collaboration.
+## SYSTEM DIAGNOSTICS - NEURAL ANALYTICS
 
-- 💼 LinkedIn: [faraz-aamir](https://www.linkedin.com/in/faraz-aamir)
-- 🌐 Portfolio: [farazaamir.vercel.app](https://farazaamir.vercel.app/)
+```
+RUNNING DEEP SYSTEM SCAN...
+ANALYZING NEURAL PATTERNS...
+GENERATING METRICS...
+```
+
+![Code Streak](https://github-readme-streak-stats.herokuapp.com/?user=Faraz-Aamir&theme=synthwave&background=0d1117&border=00ffff&stroke=ff0080&ring=00ffff&fire=ff0080&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ffff&sideLabels=00ffff&dates=ffffff&hide_border=true&border_radius=15)
+
+</div>
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,50:ff0080,100:00ffff&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,25:ff0080,50:00ffff,75:ff0080,100:00ffff&height=150&section=footer&text=HACK%20THE%20PLANET&fontSize=28&fontColor=ffffff&animation=blinking&fontAlignY=75" alt="Footer" />
+
+## ESTABLISH SECURE CONNECTION
+
+*Choose your preferred communication protocol:*
+
+<table align="center">
+<tr>
+<td align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN_TERMINAL-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0033)](https://www.linkedin.com/in/faraz-aamir)
+
+</td>
+<td align="center">
+
+[![Web Portal](https://img.shields.io/badge/WEB_PORTAL-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1a3300)](https://farazaamir.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+---
+
+### CONNECTION LOG
+
+```
+┌───────────────────────────────────────────────────────────┐
+│                                                           │
+│  "Welcome to the underground, fellow hacker.              │
+│   You've just connected to a secure terminal.             │
+│   All communications are encrypted.                       │
+│   Remember: Information wants to be free.                 │
+│   Stay vigilant. Hack the planet."                        │
+│                                                           │
+│  System Administrator: Faraz Aamir                        │
+│  Terminal ID: Faraz-Aamir                                 │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+```
 
 </div>
