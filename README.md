@@ -1,18 +1,352 @@
-# 💫 About Me:
-Cybersecurity student at FAST NUCES Islamabad  | Class of 2029<br><br>Currently learning the fundamentals of cybersecurity, networking, and computer systems.<br>Interested in ethical hacking and system security.<br><br>Focused on building strong fundamentals through consistent practice and small projects.
+<div align="center">
 
+# ⚡ NEURAL LINK ESTABLISHED ⚡
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/faraz_aamirr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/faraz-aamir) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:farazaamir126@gmail.com) 
+```
+██╗  ██╗ █████╗  ██████╗██╗  ██╗███████╗██████╗     ████████╗███████╗██████╗ ███╗   ███╗██╗███╗   ██╗ █████╗ ██╗     
+██║  ██║██╔══██╗██╔════╝██║ ██╔╝██╔════╝██╔══██╗    ╚══██╔══╝██╔════╝██╔══██╗████╗ ████║██║████╗  ██║██╔══██╗██║     
+███████║███████║██║     █████╔╝ █████╗  ██████╔╝       ██║   █████╗  ██████╔╝██╔████╔██║██║██╔██╗ ██║███████║██║     
+██╔══██║██╔══██║██║     ██╔═██╗ ██╔══╝  ██╔══██╗       ██║   ██╔══╝  ██╔══██╗██║╚██╔╝██║██║██║╚██╗██║██╔══██║██║     
+██║  ██║██║  ██║╚██████╗██║  ██╗███████╗██║  ██║       ██║   ███████╗██║  ██║██║ ╚═╝ ██║██║██║ ╚████║██║  ██║███████╗
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝       ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
+```
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Faraz-Aamir&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Faraz-Aamir&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Faraz-Aamir&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,25:00ffff,50:ff0080,75:00ffff,100:ff0080&height=180&section=header&text=◉%20Faraz Aamir%20◉&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=⚡%20CYBER%20OPERATIVE%20⚡&descAlignY=55&descAlign=50&descSize=20" alt="Cyberpunk Header" />
+
+```
+🔥 SYSTEM BREACH DETECTED 🔥
+⚡ ACCESSING MAINFRAME... ████████████ 100%
+💾 LOADING HACKER PROFILE...
+🌐 CONNECTION: SECURE
+```
 
 ---
-[![](https://komarev.com/ghpvc/?username=Faraz-Aamir&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## 🖥️ TERMINAL SESSION - USER: Faraz Aamir 🖥️
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+```bash
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ whoami
+[Your alias]
+
+┌─[root@Faraz-Aamir]─[~]  
+└──╼ $ cat /etc/location
+Islamabad, Pakistan
+
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ systemctl status
+Open to New Opportunities' 
+```
+
+</td>
+<td width="50%">
+
+```bash
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ cat ~/.profile
+HACKER_LEVEL=ELITE
+FIREWALL_STATUS=BYPASSED
+NEURAL_LINK=ACTIVE
+
+┌─[root@Faraz-Aamir]─[~]
+└──╼ $ echo $MISSION
+Cybersecurity student at FAST NUCES Islamabad | Class of 2029 Learning cybersecurity, networking, and ethical hacking.
+```
+
+</td>
+</tr>
+</table>
+
+```
+═══════════════════════════════════════════════════════════════════════════════
+⚡ NEURAL INTERFACE SYNCHRONIZED ⚡ ACCESSING DIGITAL UNDERGROUND ⚡
+═══════════════════════════════════════════════════════════════════════════════
+```
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔥 CYBER ARSENAL - WEAPONS CACHE 🔥
+
+*Loading digital warfare toolkit...*
+
+![Tech Arsenal](https://github-readme-stats.vercel.app/api/top-langs/?username=Faraz-Aamir&layout=compact&theme=synthwave&bg_color=0d1117&border_color=ff0080&title_color=00ffff&text_color=ffffff&icon_color=ff0080&hide_border=true&border_radius=10)
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+
+### 💻 **CORE SYSTEMS**
+<div style="background: linear-gradient(135deg, #0d1117 0%, #1a0033 50%, #330066 100%); padding: 20px; border: 2px solid #ff0080; border-radius: 15px;">
+
+![Primary Arsenal](https://skillicons.dev/icons?i=[![My Skills](https://skillicons.dev/icons?i=ts,react,nextjs,figma,git,github,vscode,discord)](https://skillicons.dev)&theme=dark)
+
+```
+STATUS: LOADED
+THREAT: MAXIMUM
+```
+
+</div>
+
+</td>
+<td align="center" width="25%">
+
+### 🛡️ **FRAMEWORKS**
+<div style="background: linear-gradient(135deg, #0d1117 0%, #001a33 50%, #003366 100%); padding: 20px; border: 2px solid #00ffff; border-radius: 15px;">
+
+![Framework Shield](https://img.shields.io/badge/SHIELD-Cyber Expert And Full Stack Developer-00ffff?style=for-the-badge&logo=shield&logoColor=white)
+
+```
+STATUS: ACTIVE
+DEFENSE: ONLINE
+```
+
+</div>
+
+</td>
+<td align="center" width="25%">
+
+### ⚡ **EXPLOITS**
+<div style="background: linear-gradient(135deg, #0d1117 0%, #1a3300 50%, #336600 100%); padding: 20px; border: 2px solid #00ff00; border-radius: 15px;">
+
+![Exploit Kit](https://img.shields.io/badge/EXPLOIT-Networking -00ff00?style=for-the-badge&logo=bug&logoColor=white)
+
+```
+STATUS: LEARNING
+PROGRESS: 67%
+```
+
+</div>
+
+</td>
+<td align="center" width="25%">
+
+### 🔐 **ENCRYPTION**
+<div style="background: linear-gradient(135deg, #0d1117 0%, #330011 50%, #660022 100%); padding: 20px; border: 2px solid #ff4444; border-radius: 15px;">
+
+![Security Level](https://img.shields.io/badge/SECURITY-MAXIMUM-ff4444?style=for-the-badge&logo=lock&logoColor=white)
+
+```
+STATUS: ENCRYPTED
+LEVEL: QUANTUM
+```
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 💾 ACTIVE OPERATIONS - CLASSIFIED FILES 💾
+
+```
+🔓 DECRYPTING PROJECT DATABASE...
+⚡ ACCESSING SECURE REPOSITORIES...
+🌐 LOADING OPERATION DETAILS...
+```
+
+![Matrix Divider](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
+
+</div>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+
+### 🔥 **OPERATION PHOENIX**
+#### 💻 [Your project1Name] 💻
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Faraz-Aamir&repo=[Your project1Name]&theme=synthwave&bg_color=0d1117&border_color=ff0080&title_color=00ffff&text_color=ffffff&icon_color=ff0080&hide_border=true&border_radius=10" width="100%">
+</div>
+
+```bash
+┌─[CLASSIFIED]─[OPERATION_PHOENIX]
+└──╼ $ cat mission_brief.txt
+THREAT LEVEL: ████████████ HIGH
+ENCRYPTION: AES-256
+STATUS: INFILTRATING TARGET
+```
+
+*[Your project1Description]*
+
+[![ACCESS TERMINAL](https://img.shields.io/badge/🔓_ACCESS_TERMINAL-ff0080?style=for-the-badge&logo=terminal&logoColor=white)]([Your project1Link])
+
+</td>
+<td width="50%" align="center">
+
+### ⚡ **OPERATION NEON**
+#### 💻 [Your project2Name] 💻
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Faraz-Aamir&repo=[Your project2Name]&theme=synthwave&bg_color=0d1117&border_color=00ffff&title_color=ff0080&text_color=ffffff&icon_color=00ffff&hide_border=true&border_radius=10" width="100%">
+</div>
+
+```bash
+┌─[CLASSIFIED]─[OPERATION_NEON]
+└──╼ $ cat mission_brief.txt
+THREAT LEVEL: ████████████ CRITICAL
+ENCRYPTION: QUANTUM
+STATUS: BREACHING FIREWALL
+```
+
+*[Your project2Description]*
+
+[![HACK MAINFRAME](https://img.shields.io/badge/⚡_HACK_MAINFRAME-00ffff?style=for-the-badge&logo=hackerrank&logoColor=black)]([Your project2Link])
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### 🌐 **OPERATION MATRIX**
+#### 💻 [Your project3Name] 💻
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Faraz-Aamir&repo=[Your project3Name]&theme=synthwave&bg_color=0d1117&border_color=00ff00&title_color=ff4444&text_color=ffffff&icon_color=00ff00&hide_border=true&border_radius=10" width="60%">
+</div>
+
+```bash
+┌─[TOP_SECRET]─[OPERATION_MATRIX]
+└──╼ $ cat mission_brief.txt
+THREAT LEVEL: ████████████ MAXIMUM
+ENCRYPTION: NEURAL_LINK
+STATUS: ACCESSING THE MATRIX
+CLEARANCE: EYES ONLY
+```
+
+*[Your project3Description]*
+
+[![ENTER MATRIX](https://img.shields.io/badge/🌐_ENTER_MATRIX-00ff00?style=for-the-badge&logo=matrix&logoColor=black)]([Your project3Link])
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 📊 SYSTEM DIAGNOSTICS - NEURAL ANALYTICS 📊
+
+```
+🔥 RUNNING DEEP SYSTEM SCAN...
+⚡ ANALYZING NEURAL PATTERNS...
+💾 GENERATING HACKER METRICS...
+```
+
+![Activity Matrix](https://github-readme-activity-graph.vercel.app/graph?username=Faraz-Aamir&bg_color=0d1117&color=ff0080&line=00ffff&point=ffffff&area=true&hide_border=true&theme=synthwave)
+
+<table>
+<tr>
+<td align="center">
+
+![Hacker Stats](https://github-readme-stats.vercel.app/api?username=Faraz-Aamir&show_icons=true&theme=synthwave&bg_color=0d1117&border_color=ff0080&title_color=00ffff&text_color=ffffff&icon_color=ff0080&hide_border=true&border_radius=15)
+
+</td>
+<td align="center">
+
+![Code Streak](https://github-readme-streak-stats.herokuapp.com/?user=Faraz-Aamir&theme=synthwave&background=0d1117&border=00ffff&stroke=ff0080&ring=00ffff&fire=ff0080&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00ffff&sideLabels=00ffff&dates=ffffff&hide_border=true&border_radius=15)
+
+</td>
+</tr>
+</table>
+
+### 🔥 **NEURAL NETWORK STATUS** 🔥
+
+<div align="center">
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  🖥️  TERMINAL METRICS                                       │
+├─────────────────────────────────────────────────────────────┤
+│  ⚡ ACTIVE CONNECTIONS: [VISITOR_COUNT]                     │
+│  💾 REPOSITORIES HACKED: [REPO_COUNT]                      │
+│  🔥 COMMITS PUSHED: [COMMIT_COUNT]                         │
+│  🌐 NEURAL UPTIME: [STREAK_DAYS] DAYS                      │
+│  🛡️ SECURITY BREACHES: 0 (UNHACKABLE)                     │
+└─────────────────────────────────────────────────────────────┘
+```
+
+![Digital Trophies](https://github-profile-trophy.vercel.app/?username=Faraz-Aamir&theme=synthwave&no-frame=false&no-bg=false&margin-w=4&row=2&column=4&border_color=ff0080&title_color=00ffff)
+
+</div>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,25:ff0080,50:00ffff,75:ff0080,100:00ffff&height=150&section=footer&text=⚡%20HACK%20THE%20PLANET%20⚡&fontSize=28&fontColor=ffffff&animation=blinking&fontAlignY=75" alt="Cyberpunk Footer" />
+
+## 🌐 ESTABLISH SECURE CONNECTION 🌐
+
+*Choose your preferred communication protocol:*
+
+<table align="center">
+<tr>
+<td align="center">
+
+[![LinkedIn Terminal](https://img.shields.io/badge/💼_LINKEDIN_TERMINAL-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0033)](https://www.linkedin.com/in/faraz-aamir)
+
+</td>
+<td align="center">
+
+[![Twitter Feed](https://img.shields.io/badge/🐦_TWITTER_FEED-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=001a33)]([Your twitter])
+
+</td>
+<td align="center">
+
+[![Web Portal](https://img.shields.io/badge/🌐_WEB_PORTAL-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1a3300)](https://farazaamir.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+---
+
+### 💾 **CONNECTION LOG** 💾
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/Faraz-Aamir/count.svg?color=ff0080&style=for-the-badge&background=0d1117" alt="Terminal Sessions" />
+</p>
+
+```
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                 │
+│  ⚡ "Welcome to the underground, fellow hacker.                                 │
+│     You've just connected to a secure terminal.                                │
+│     All communications are encrypted and untraceable.                          │
+│     Remember: Information wants to be free.                                    │
+│     Stay anonymous. Stay vigilant. Hack the planet." ⚡                        │
+│                                                                                 │
+│  💾 System Administrator: Faraz Aamir                                             │
+│  🔥 Terminal ID: Faraz-Aamir                                                  │
+│  🌐 Last Login: [TIMESTAMP_NOW]                                               │
+│                                                                                 │
+└─────────────────────────────────────────────────────────────────────────────────┘
+```
+
+<sub>*🔐 This terminal session is secured with quantum encryption. All data transmissions are protected by advanced cybersecurity protocols. 🔐*</sub>
+
+![Terminal End](https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif)
+
+</div>
