@@ -90,7 +90,7 @@ NEURAL INTERFACE SYNCHRONIZED | ACCESSING DIGITAL UNDERGROUND
 
 ### CORE SYSTEMS
 
-[![Skills](https://skillicons.dev/icons?i=linux,kali,bash,cpp,python,js,ts,html,css,nodejs,react,nextjs,figma,git,github,vscode,discord&theme=dark&perline=4)](https://skillicons.dev)
+![Stack](https://img.shields.io/badge/STACK-17%20TOOLS%20LOADED-ff0080?style=for-the-badge)
 
 ```
 STATUS: LOADED
@@ -136,6 +136,12 @@ LEVEL: QUANTUM
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="./assets/skills-arsenal.svg" alt="Tech Arsenal" width="100%" />
+
+</div>
 
 ---
 
